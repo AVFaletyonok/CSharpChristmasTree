@@ -11,14 +11,19 @@ The application have the following functionality:
 - You can set the app above the other windows.
 - The app saves previous settings in a binary file.
 
-<img src="materials%2Fpictures%2FChristmasTreePlay.gif" alt="ChristmasTreePlay.gif" width="600" height="315">
+<img src="materials%2Fpictures%2FChristmasTreePlay.gif" alt="ChristmasTreePlay.gif" width="700" height="365">
 
-<img src="materials%2Fpictures%2FWindow.png" alt="Window.png" width="600" height="340">
+#### Common view  
+<img src="materials%2Fpictures%2FWindow.png" alt="Window.png" width="700" height="400">
 
-<img src="materials%2Fpictures%2FAbout_application.png" alt="About_application.png" width="900" height="500">
+#### About application  
+<img src="materials%2Fpictures%2FAbout_application.png" alt="About_application.png" width="700" height="400">
 
-![Settings.png](materials%2Fpictures%2FSettings.png)
+#### Settings  
+<img src="materials%2Fpictures%2FSettings.png" alt="Settings.png" width="700" height="400">
 
-![Tiny_size.png](materials%2Fpictures%2FTiny_size.png)
+#### Tiny size  
+<img src="materials%2Fpictures%2FTiny_size.png" alt="Tiny_size.png" width="700" height="400">
 
-![Large_size.png](materials%2Fpictures%2FLarge_size.png)
+#### Large size  
+<img src="materials%2Fpictures%2FLarge_size.png" alt="Large_size.png" width="700" height="400">
