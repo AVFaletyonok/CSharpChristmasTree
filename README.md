@@ -1,7 +1,7 @@
 # Christmas Tree
 
-A Christmas tree, which is written in C# and uses two threads(tree and snow particles),  
-will decorate your desktop and create a festive Christmas and New Year’s atmosphere 🎄.  
+A Christmas tree, which is written in C# and uses two threads (tree and snow particles),  
+will decorate your desktop and create a festive Christmas and New Year atmosphere 🎄.  
 Even outside the winter season, it lets you relive the freshness of winter and the magic of Christmas Eve.
 
 The application have the following functionality:
